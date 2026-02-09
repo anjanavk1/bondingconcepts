@@ -1,0 +1,174 @@
+/* Modern Footer Styles */
+
+.footer {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    padding: 5rem 0 2rem;
+    border-top: 4px solid #D4AF37;
+    margin-top: auto;
+}
+
+.footerGrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+/* Brand Column */
+.brandCol {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.footerLogo {
+    width: 60px;
+    height: auto;
+    filter: brightness(0) invert(1);
+    opacity: 0.9;
+}
+
+.brandDesc {
+    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #999;
+    max-width: 300px;
+}
+
+/* Links Columns */
+.footerTitle {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.footerTitle::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 2px;
+    background: #D4AF37;
+}
+
+.footerLinkList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footerLink {
+    color: #bbb;
+    text-decoration: none;
+    transition: all 0.3s;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.footerLink:hover {
+    color: #D4AF37;
+    transform: translateX(5px);
+}
+
+.footerLink::before {
+    content: '›';
+    color: #D4AF37;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.footerLink:hover::before {
+    opacity: 1;
+}
+
+/* Contact Column */
+.contactList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.contactItem {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    color: #bbb;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.contactIcon {
+    color: #D4AF37;
+    font-size: 1.1rem;
+    margin-top: 2px;
+}
+
+/* Bottom Bar */
+.footerBottom {
+    border-top: 1px solid #333;
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.copyright {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.socialIcons {
+    display: flex;
+    gap: 1rem;
+}
+
+.socialIcon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D4AF37;
+    text-decoration: none;
+    transition: all 0.3s;
+    border: 1px solid #D4AF37;
+    /* Added border for more gold accent */
+}
+
+.socialIcon:hover {
+    background: #D4AF37;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .footerGrid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .footerGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .footerBottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}

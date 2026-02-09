@@ -1,0 +1,155 @@
+/* Modern Contact Page Styles */
+
+.page {
+    position: relative;
+    overflow-x: hidden;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c3e50 100%);
+    color: white;
+    padding: 6rem 0 10rem;
+    /* Extra padding bottom for overlap */
+    text-align: center;
+    position: relative;
+}
+
+.heroTitle {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.heroSubtitle {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Floating Contact Cards */
+.cardsSection {
+    margin-top: -5rem;
+    position: relative;
+    z-index: 10;
+    margin-bottom: 5rem;
+}
+
+.cardsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.cardIcon {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    display: block;
+    color: #D4AF37;
+}
+
+.cardTitle {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #222;
+}
+
+.cardText {
+    color: #666;
+    line-height: 1.6;
+}
+
+.cardBtn {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #D4AF37;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Split Layout Section */
+.splitSection {
+    padding-bottom: 6rem;
+}
+
+.splitGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.formWrapper {
+    background: white;
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+}
+
+.formHeader {
+    margin-bottom: 2rem;
+}
+
+.formTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.formDesc {
+    color: #666;
+}
+
+.mapWrapper {
+    height: 100%;
+    min-height: 600px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background: #eee;
+    position: relative;
+}
+
+.mapFrame {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    filter: grayscale(100%);
+    /* Stylish grayscale map */
+    transition: filter 0.3s ease;
+}
+
+.mapWrapper:hover .mapFrame {
+    filter: grayscale(0%);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .cardsGrid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .splitGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .mapWrapper {
+        min-height: 400px;
+    }
+}

@@ -1,0 +1,178 @@
+.section {
+    padding: 6rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.bgLight {
+    background-color: #f8f9fa;
+}
+
+.bgDark {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+/* Intro Section */
+.introContainer {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+.subtitle {
+    display: inline-block;
+    color: #D4AF37;
+    /* Gold */
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    color: inherit;
+}
+
+.description {
+    font-size: 1.15rem;
+    color: inherit;
+    opacity: 0.8;
+    line-height: 1.8;
+}
+
+/* Services Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+/* Why Choose Us Grid */
+.featuresGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+}
+
+.featureCard {
+    background: rgba(255, 255, 255, 0.05);
+    /* Glass-like on dark */
+    padding: 2.5rem;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.featureCard:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #D4AF37;
+}
+
+.featureIcon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #D4AF37, #B59020);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    color: black;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+.featureTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.featureDesc {
+    color: #e0e0e0;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Process Section */
+.processSteps {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-top: 4rem;
+    position: relative;
+}
+
+.processSteps::before {
+    content: '';
+    position: absolute;
+    top: 35px;
+    left: 50px;
+    right: 50px;
+    height: 2px;
+    background: #e0e0e0;
+    z-index: 0;
+}
+
+.stepItem {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    flex: 1;
+}
+
+.stepNumber {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border: 3px solid #D4AF37;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #222;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.stepTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: #222;
+}
+
+.stepDesc {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+    .processSteps {
+        flex-direction: column;
+        align-items: center;
+        gap: 3rem;
+    }
+
+    .processSteps::before {
+        display: none;
+    }
+
+    .stepItem {
+        width: 100%;
+        max-width: 500px;
+    }
+}

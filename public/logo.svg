@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F2E29F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C5A028;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Crown -->
+  <path d="M28 20 L35 10 L45 18 L55 10 L62 20 Z" fill="url(#goldGradient)" />
+  <rect x="28" y="22" width="34" height="4" rx="1" fill="url(#goldGradient)" />
+  
+  <!-- Pillar / Vertical Lines -->
+  <rect x="28" y="30" width="8" height="50" rx="1" fill="url(#goldGradient)" />
+  <rect x="38" y="30" width="4" height="50" rx="1" fill="url(#goldGradient)" />
+  
+  <!-- B Curves -->
+  <path d="M45 30 
+           H 65 C 80 30, 80 55, 65 55 
+           H 55 
+           C 70 55, 70 80, 50 80 
+           H 45 V 30 Z" 
+           fill="none" stroke="url(#goldGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+           
+  <path d="M45 55 H 55" stroke="url(#goldGradient)" stroke-width="4" />
+</svg>

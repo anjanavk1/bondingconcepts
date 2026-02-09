@@ -1,0 +1,61 @@
+.breadcrumb {
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.breadcrumb a {
+    color: #D4AF37;
+    text-decoration: none;
+    margin: 0 0.5rem;
+}
+
+.breadcrumb a:first-child {
+    margin-left: 0;
+}
+
+.breadcrumb span {
+    color: #333;
+    font-weight: 600;
+    margin-left: 0.5rem;
+}
+
+.mainContent {
+    max-width: 800px;
+}
+
+.description {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 3rem;
+}
+
+.infoBox {
+    background: #f9f9f9;
+    padding: 2.5rem;
+    border-radius: 12px;
+    border-left: 4px solid #D4AF37;
+}
+
+.infoBox h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.infoBox ul {
+    margin-top: 1.5rem;
+    padding-left: 1.25rem;
+}
+
+.infoBox li {
+    margin-bottom: 0.75rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .infoBox {
+        padding: 1.5rem;
+    }
+}

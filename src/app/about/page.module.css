@@ -1,0 +1,156 @@
+.section {
+    padding: 6rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.bgLight {
+    background-color: #f9f9f9;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.reverse {
+    direction: rtl;
+    /* Trick to reverse order, but better to use order property or proper grid placement */
+}
+
+/* Better reverse approach: */
+.gridReverse .textContent {
+    order: 2;
+}
+
+.gridReverse .imageContainer {
+    order: 1;
+}
+
+.textContent {
+    direction: ltr;
+    /* Reset direction if using the trick, but I'll use order */
+}
+
+/* Image Styling */
+.imageContainer {
+    position: relative;
+    height: 500px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.imageContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.imageContainer:hover img {
+    transform: scale(1.05);
+}
+
+/* Typography */
+.subtitle {
+    display: inline-block;
+    color: #D4AF37;
+    /* Gold */
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    color: #222;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* Values Grid */
+.valuesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.valueCard {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    text-align: center;
+}
+
+.valueCard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    border-color: #D4AF37;
+}
+
+.valueIcon {
+    width: 60px;
+    height: 60px;
+    background: rgba(212, 175, 55, 0.1);
+    /* Gold tint */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    color: #D4AF37;
+    font-size: 1.5rem;
+}
+
+.valueTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.valueDesc {
+    color: #777;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 992px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .gridReverse .textContent {
+        order: 1;
+    }
+
+    .gridReverse .imageContainer {
+        order: 2;
+    }
+
+    .imageContainer {
+        height: 350px;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+}
